@@ -1,6 +1,6 @@
 # NexusOS
 
-NexusOS (formerly TestOS) is an independent operating system project developed by github.com/timon4ikru(Timon4ikRU). The project began as a childhood experiment at age 10 and evolved into a functional OS core by age 13. Designed as a hobbyist system for educational purposes, NexusOS aims to explore low-level programming, kernel design, and lightweight computing.
+NexusOS (formerly TestOS) is an independent operating system project developed by Timon4ikRU. The project began as a childhood experiment at age 10 and evolved into a functional OS core by age 13. Designed as a hobbyist system for educational purposes, NexusOS aims to explore low-level programming, kernel design, and lightweight computing.
 
 ## History
 
