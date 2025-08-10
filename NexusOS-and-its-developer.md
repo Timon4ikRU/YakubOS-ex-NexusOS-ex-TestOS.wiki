@@ -8,7 +8,7 @@ The development of NexusOS started in 2022 when Timon4ikRU (next - Timofey), the
 
 ## Technical Overview
 
-1. **Type**: Monolithic/microkernel (specify)
+1. **Type**: Microkernel
 2. **Target architectures**: x86 (**planned**: ARM/RISC-V)
 3. **Written in**: Python (**planned**: C _or_ Assembly)
 4. **License**: MIT
