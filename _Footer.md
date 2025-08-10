@@ -1,6 +1,6 @@
 <div style="border-top: 1px dashed #ccc; margin-top: 20px; padding-top: 10px; font-size: 0.9em;">
   <center>
-    <a href="https://github.com/timon4ikru/NexusOS-started-as-TestOS" target="_blank">🔗 Исходники</a> • 
+    <a href="https://github.com/timon4ikru/NexusOS-started-as-TestOS" target="_blank">🔗 Source code</a> • 
     <a href="mailto:timofey202419@outlook.com">📧 Contact developer</a><br>
     <sub>NexusOS — проект с душой. Спасибо за интерес!</sub>
   </center>
