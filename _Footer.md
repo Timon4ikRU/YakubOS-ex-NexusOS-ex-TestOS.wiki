@@ -2,6 +2,6 @@
   <center>
     <a href="https://github.com/timon4ikru/NexusOS-started-as-TestOS" target="_blank">🔗 Source code</a> • 
     <a href="mailto:timofey202419@outlook.com">📧 Contact developer</a><br>
-    <sub>NexusOS is a project with a soul. Thank you for your interest!</sub>
+    <sub>YakubOS and NexusOS are projects with a soul. Thank you for your interest!</sub>
   </center>
 </div>
