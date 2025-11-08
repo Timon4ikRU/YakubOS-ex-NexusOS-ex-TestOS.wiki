@@ -2,7 +2,7 @@
 - [[Home]]
 - [[YakubOS and its developer]]
 - [[Installation-Guide]] 
-- [[Guide to create you own version]]
+- [[Guide to create your own version]]
 
 **📖 User Guide**
 - [[Command-Reference]]
